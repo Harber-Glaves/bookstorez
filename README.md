@@ -30,7 +30,7 @@ https://bookstorez.io/api/mcp
 | **Claude** (web, desktop, phone) | Customize, then Connectors, Add, Add custom connector. Paste the address and press Connect. |
 | **ChatGPT** | Plugins, then the plus button, Add custom MCP server. Paste the address and choose OAuth. In a new chat, type `@` and pick Bookstorez. |
 | **Gemini** (web, then phone) | On a computer, open gemini.google.com, then Settings, Connected Apps, Add a custom app. Paste the address and press Next. In a chat, type `@` and pick Bookstorez. For now, Google offers this to adults in the US, in English. |
-| **Grok** | Open grok.com/connectors, then New Connector, Custom. Paste the address and sign in. |
+| **Grok** | Open grok.com/connectors, scroll to the bottom and press Add a custom connector. Name it bookstorez, paste the address, press Add MCP and sign in. |
 | **Claude Code** | `claude mcp add --transport http bookstorez https://bookstorez.io/api/mcp`, then type `/mcp` and sign in. |
 | **Codex** | `codex mcp add bookstorez --url https://bookstorez.io/api/mcp` |
 | **Cursor** | Add `{"mcpServers": {"bookstorez": {"url": "https://bookstorez.io/api/mcp"}}}` to `.cursor/mcp.json`. |
