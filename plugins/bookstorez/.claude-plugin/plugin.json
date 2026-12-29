@@ -7,6 +7,9 @@
   "homepage": "https://bookstorez.io/connect-ai",
   "repository": "https://github.com/Harber-Glaves/bookstorez",
   "privacyPolicyUrl": "https://bookstorez.io/privacy",
+  "termsOfServiceUrl": "https://bookstorez.io/terms",
+  "documentationUrl": "https://bookstorez.io/connect-ai",
+  "supportUrl": "https://bookstorez.io/about#contact",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": ["ebooks", "self-publishing", "book-cover", "printables", "workbook", "digital-products", "sell-ebooks", "pdf"]
