@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bookstorez",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting in your Bookstorez shop for you to check and publish.",
   "author": { "name": "Harber Glaves Trading Ltd", "email": "hello@bookstorez.io", "url": "https://bookstorez.io" },
   "homepage": "https://bookstorez.io/connect-ai",
@@ -13,9 +13,9 @@
       "interface": {
         "displayName": "Bookstorez",
         "shortDescription": "Make ebooks for your shop",
-        "longDescription": "Bookstorez is a marketplace where people sell ebooks, guides, workbooks and printables from their own shop.\n\nTalk your book through in ChatGPT, using your own notes and experience. ChatGPT writes the chapters with you, and Bookstorez turns them into a designed PDF with a cover, in US Letter, A4 and a black and white version for printing. The book arrives in your shop as a draft.\n\nYou can also add a PDF or EPUB you have already finished, write its title and description, set its price, add a cover, see what each draft still needs, and ask what you have sold and whether you are set up to be paid.\n\nNothing goes on sale from here. You open each draft on Bookstorez, check it, confirm it is your own work and publish it yourself. Bookstorez cannot change a book that is on sale, though it can take one off sale when you ask. It never shows buyers' names or email addresses, and it cannot see bank details or move money.\n\nYou need a Bookstorez shop, which is free to open. Each book made here counts as one of your shop's books for the month.",
+        "longDescription": "Bookstorez is a marketplace where people sell ebooks, guides, workbooks and printables from their own shop.\n\nTalk your book through in ChatGPT, using your own notes and experience. ChatGPT writes the chapters with you, and Bookstorez turns them into a designed PDF with a cover, in US Letter, A4 and a black and white version for printing. The book arrives in your shop as a draft.\n\nYou can also add a PDF or EPUB you have already finished, write its title and description, set its price, add a cover, see what each draft still needs, and ask what you have sold and whether you are set up to be paid.\n\nNothing goes on sale from here. You open each draft on Bookstorez, check it, confirm it is your own work and publish it yourself. Bookstorez cannot change a book that is on sale, though it can take one off sale when you ask. It never shows buyers' names or email addresses, and it cannot see bank details or move money.\n\nYou need a Bookstorez shop to connect. Shops have a monthly limit on how many books they can make.",
         "developerName": "Harber Glaves Trading Ltd",
-        "category": "Productivity",
+        "category": "Creativity",
         "capabilities": ["Make a designed PDF book with a cover", "Prepare products in your shop", "See drafts, sales and payout status"],
         "websiteURL": "https://bookstorez.io/connect-ai",
         "supportURL": "https://bookstorez.io/connect-ai",

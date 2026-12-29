@@ -1,7 +1,7 @@
 {
   "name": "bookstorez",
   "displayName": "Bookstorez",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting in your Bookstorez shop for you to check and publish.",
   "author": { "name": "Harber Glaves Trading Ltd", "email": "hello@bookstorez.io", "url": "https://bookstorez.io" },
   "homepage": "https://bookstorez.io/connect-ai",
