@@ -4,11 +4,12 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = ["plugin.json", "mcp.json", "README.md", "LICENSE", "assets/logo.png",
-         *sorted(p.relative_to(ROOT).as_posix() for p in ROOT.glob("skills/*/SKILL.md"))]
+CLAUDE = ROOT / "plugins/bookstorez"  # the Claude plugin, which holds the skills both packages use
+FILES = {name: ROOT / name for name in ("plugin.json", "mcp.json", "README.md", "LICENSE", "assets/logo.png")}
+FILES |= {p.relative_to(CLAUDE).as_posix(): p for p in sorted(CLAUDE.glob("skills/*/SKILL.md"))}
 
 plugin = json.loads((ROOT / "plugin.json").read_text(encoding="utf-8"))
-claude = json.loads((ROOT / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
+claude = json.loads((CLAUDE / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
 server = json.loads((ROOT / "server.json").read_text(encoding="utf-8"))
 assert plugin["version"] == claude["version"] == server["version"], "the three version numbers must match"
 
@@ -23,6 +24,6 @@ assert len(server["description"]) <= 100, "the registry allows 100 characters"
 out = ROOT / "dist" / "bookstorez-openai.zip"
 out.parent.mkdir(exist_ok=True)
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-    for name in FILES:
-        z.write(ROOT / name, name)
+    for name, path in FILES.items():
+        z.write(path, name)
 print(f"{out} ({len(FILES)} files, version {plugin['version']})")

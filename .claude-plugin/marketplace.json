@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "bookstorez",
-      "source": "./",
+      "source": "./plugins/bookstorez",
       "description": "Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting in your Bookstorez shop."
     }
   ]

@@ -8,5 +8,6 @@
   "repository": "https://github.com/Harber-Glaves/bookstorez",
   "privacyPolicyUrl": "https://bookstorez.io/privacy",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["ebooks", "self-publishing", "book-cover", "printables", "workbook", "digital-products", "sell-ebooks", "pdf"]
 }
