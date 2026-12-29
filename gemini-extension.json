@@ -1,0 +1,10 @@
+{
+  "name": "bookstorez",
+  "version": "1.0.1",
+  "description": "Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting in your Bookstorez shop for you to check and publish.",
+  "mcpServers": {
+    "bookstorez": {
+      "httpUrl": "https://bookstorez.io/api/mcp"
+    }
+  }
+}

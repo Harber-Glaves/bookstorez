@@ -1,10 +1,10 @@
-<img src="assets/logo.png" alt="Bookstorez" width="72">
+# Bookstorez MCP server: make and sell ebooks with Claude, ChatGPT, Gemini or Grok
 
-# Bookstorez for Claude, ChatGPT and other AI apps
+![Three pages of a puppy workbook made with the Bookstorez MCP server](assets/social.png)
 
 Write a book with your AI. Get it back as a designed PDF with a cover, waiting in your own shop.
 
-[Bookstorez](https://bookstorez.io) is a marketplace for ebooks, guides, workbooks, planners and printables. This connects the AI app you already use to your Bookstorez shop, so you can talk a book through, have it designed, and get it ready to sell without copying anything between tabs.
+[Bookstorez](https://bookstorez.io) is a marketplace for ebooks, guides, workbooks, planners and printables. The Bookstorez MCP server connects the AI app you already use to your Bookstorez shop, so you can talk a book through, have it designed, and get it ready to sell without copying anything between tabs.
 
 **You always have the last word.** Everything it makes is a draft. You read it, say it's your own work, and press Publish.
 
@@ -15,7 +15,7 @@ Write a book with your AI. Get it back as a designed PDF with a cover, waiting i
 - "Look at my drafts and tell me what each one still needs before I can publish it."
 - "What have I sold this month, and am I set up to be paid?"
 
-There are longer ones in [docs/examples.md](docs/examples.md).
+There are longer ones in [docs/examples.md](docs/examples.md), and a full walk through in [How to make an ebook with ChatGPT or Claude](https://bookstorez.io/guides/selling/how-to-make-an-ebook-with-chatgpt-or-claude).
 
 ## Connect it
 
@@ -29,12 +29,14 @@ https://bookstorez.io/api/mcp
 | --- | --- |
 | **Claude** (web, desktop, phone) | Customize, then Connectors, Add, Add custom connector. Paste the address and press Connect. |
 | **ChatGPT** | Plugins, then the plus button, Add custom MCP server. Paste the address and choose OAuth. In a new chat, type `@` and pick Bookstorez. |
+| **Gemini** (web, then phone) | On a computer, open gemini.google.com, then Settings, Connected Apps, Add a custom app. Paste the address and press Next. In a chat, type `@` and pick Bookstorez. For now, Google offers this to adults in the US, in English. |
+| **Grok** | Open grok.com/connectors, then New Connector, Custom. Paste the address and sign in. |
 | **Claude Code** | `claude mcp add --transport http bookstorez https://bookstorez.io/api/mcp`, then type `/mcp` and sign in. |
 | **Codex** | `codex mcp add bookstorez --url https://bookstorez.io/api/mcp` |
 | **Cursor** | Add `{"mcpServers": {"bookstorez": {"url": "https://bookstorez.io/api/mcp"}}}` to `.cursor/mcp.json`. |
-| **Gemini CLI** | Add `{"mcpServers": {"bookstorez": {"httpUrl": "https://bookstorez.io/api/mcp"}}}` to `.gemini/settings.json`, then type `/mcp auth bookstorez`. |
+| **Gemini CLI** | `gemini extensions install https://github.com/Harber-Glaves/bookstorez`, then type `/mcp auth bookstorez`. |
 
-Some apps only let you add your own connections on certain plans. Step-by-step instructions for each app are at [bookstorez.io/connect-ai](https://bookstorez.io/connect-ai).
+Some apps only let you add your own connections on certain plans or in certain countries. Step-by-step instructions for each app are at [bookstorez.io/connect-ai](https://bookstorez.io/connect-ai).
 
 ### As a Claude Code plugin
 
@@ -57,9 +59,15 @@ claude plugin install bookstorez@bookstorez
 
 Your AI writes the words. Bookstorez lays them out, checks that every page fits, designs the cover and prints three PDFs: US Letter, A4 and a black and white version for printing at home.
 
+## What it can change or delete
+
+- It can change a draft, or a product you've taken off sale: the words, price, files and pictures.
+- It can delete a draft that has never been published, along with its files. That can't be undone.
+- It can take a product off sale. Only you can put it back.
+
 ## What it can't do
 
-- Put anything on sale, or change a product that's on sale. It can take one off sale if you ask.
+- Put anything on sale, or change a product that's on sale.
 - See a buyer's name or email address.
 - See your bank details, change where you're paid, or move money.
 
