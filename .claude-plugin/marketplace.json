@@ -1,0 +1,12 @@
+{
+  "name": "bookstorez",
+  "description": "The Bookstorez plugin: make ebooks and sell them from your own shop.",
+  "owner": { "name": "Harber Glaves Trading Ltd", "email": "hello@bookstorez.io" },
+  "plugins": [
+    {
+      "name": "bookstorez",
+      "source": "./",
+      "description": "Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting in your Bookstorez shop."
+    }
+  ]
+}

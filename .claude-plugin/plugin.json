@@ -1,0 +1,12 @@
+{
+  "name": "bookstorez",
+  "displayName": "Bookstorez",
+  "version": "1.0.0",
+  "description": "Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting in your Bookstorez shop for you to check and publish.",
+  "author": { "name": "Harber Glaves Trading Ltd", "email": "hello@bookstorez.io", "url": "https://bookstorez.io" },
+  "homepage": "https://bookstorez.io/connect-ai",
+  "repository": "https://github.com/Harber-Glaves/bookstorez",
+  "privacyPolicyUrl": "https://bookstorez.io/privacy",
+  "license": "MIT",
+  "keywords": ["ebooks", "self-publishing", "book-cover", "printables", "workbook", "digital-products", "sell-ebooks", "pdf"]
+}

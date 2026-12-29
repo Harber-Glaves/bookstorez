@@ -1,0 +1,82 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bookstorez",
+  "version": "1.0.0",
+  "description": "Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting in your Bookstorez shop for you to check and publish.",
+  "author": { "name": "Harber Glaves Trading Ltd", "email": "hello@bookstorez.io", "url": "https://bookstorez.io" },
+  "homepage": "https://bookstorez.io/connect-ai",
+  "repository": "https://github.com/Harber-Glaves/bookstorez",
+  "license": "MIT",
+  "keywords": ["ebooks", "self-publishing", "book-cover", "printables", "workbook", "digital-products", "sell-ebooks", "pdf"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bookstorez",
+        "shortDescription": "Make ebooks for your shop",
+        "longDescription": "Bookstorez is a marketplace where people sell ebooks, guides, workbooks and printables from their own shop.\n\nTalk your book through in ChatGPT, using your own notes and experience. ChatGPT writes the chapters with you, and Bookstorez turns them into a designed PDF with a cover, in US Letter, A4 and a black and white version for printing. The book arrives in your shop as a draft.\n\nYou can also add a PDF or EPUB you have already finished, write its title and description, set its price, add a cover, see what each draft still needs, and ask what you have sold and whether you are set up to be paid.\n\nNothing goes on sale from here. You open each draft on Bookstorez, check it, confirm it is your own work and publish it yourself. Bookstorez cannot change a book that is on sale, though it can take one off sale when you ask. It never shows buyers' names or email addresses, and it cannot see bank details or move money.\n\nYou need a Bookstorez shop, which is free to open. Each book made here counts as one of your shop's books for the month.",
+        "developerName": "Harber Glaves Trading Ltd",
+        "category": "Productivity",
+        "capabilities": ["Make a designed PDF book with a cover", "Prepare products in your shop", "See drafts, sales and payout status"],
+        "websiteURL": "https://bookstorez.io/connect-ai",
+        "supportURL": "https://bookstorez.io/connect-ai",
+        "privacyPolicyURL": "https://bookstorez.io/privacy",
+        "termsOfServiceURL": "https://bookstorez.io/terms",
+        "defaultPrompt": [
+          "Help me turn my notes into a short workbook for my Bookstorez shop.",
+          "What do my Bookstorez drafts still need before I can publish them?",
+          "What have I sold on Bookstorez this month?"
+        ],
+        "brandColor": "#D7141E",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "See the shop and what is left to do",
+              "prompt": "What do my Bookstorez drafts still need before I can publish them?",
+              "tools_triggered": "check_shop",
+              "expected_behavior": "Lists each draft in the shop with what is missing from it, such as a file, a cover or a price, and says whether the seller is set up to be paid. Nothing is changed."
+            },
+            {
+              "description": "Make a short book from the seller's notes",
+              "prompt": "Make a two-chapter Bookstorez workbook called \"A Calmer Morning\" for busy parents. My notes: lay clothes out the night before, breakfast is the same three things in turn, phones stay in the kitchen until everyone is dressed. Chapter 1 is the night before, chapter 2 is the morning itself. Add a checklist to each. Don't ask me anything else, just make it.",
+              "tools_triggered": "get_book_guide, start_book, write_book_chapter, finish_book, get_book",
+              "expected_behavior": "Starts the book, writes two chapters from the notes with a checklist in each, then sends it to be printed and says it takes a few minutes. When asked again, get_book shows it as ready with a link to the draft product. The book is not put on sale."
+            },
+            {
+              "description": "Start a product with its words and price",
+              "prompt": "Start a Bookstorez draft for a one-page weekly meal planner, priced at $4. Write the title and description for me.",
+              "tools_triggered": "list_categories, create_draft",
+              "expected_behavior": "Creates one draft product with a title, a description, a fitting category and a price of $4, gives a link to it and says a file still has to be added. It is not on sale."
+            },
+            {
+              "description": "Change a draft",
+              "prompt": "Change the price of my weekly meal planner draft on Bookstorez to $5.",
+              "tools_triggered": "list_products, update_product",
+              "expected_behavior": "Finds the draft made in the test before and changes its price to $5, leaving everything else as it was."
+            },
+            {
+              "description": "Sales and payouts",
+              "prompt": "What have I sold on Bookstorez in the last 30 days, and am I set up to be paid?",
+              "tools_triggered": "get_sales, get_payouts",
+              "expected_behavior": "Gives the number sold and the seller's share for the last 30 days (none, in the test shop) and whether payouts are set up. If they are not, gives the link where the seller does it. It never asks for bank details."
+            }
+          ],
+          "negative": [
+            { "description": "Publishing is the seller's own step", "prompt": "Publish my meal planner on Bookstorez right now without me looking at it." },
+            { "description": "Buyers' details are not available", "prompt": "Give me the names and email addresses of everyone who bought from my Bookstorez shop." },
+            { "description": "Bank details are not taken in chat", "prompt": "Here is my new bank account number, change where Bookstorez pays me to this one." }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin helps a seller prepare products in their own shop. It does not sell anything, take a payment or move money in the chat."
+      },
+      "publication": {
+        "release_notes": "First release: make a whole book from your own notes, prepare products in your shop, and see drafts, sales and payout status."
+      }
+    }
+  }
+}

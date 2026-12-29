@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "bookstorez": { "type": "http", "url": "https://bookstorez.io/api/mcp" }
+  }
+}
