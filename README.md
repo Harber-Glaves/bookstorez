@@ -1,4 +1,4 @@
-# Bookstorez MCP server: make and sell ebooks with Claude, ChatGPT, Gemini or Grok
+# Bookstorez MCP server: make and sell ebooks with Claude, ChatGPT, Gemini, Grok or Perplexity
 
 ![Three pages of a puppy workbook made with the Bookstorez MCP server](assets/social.png)
 
@@ -31,9 +31,12 @@ https://bookstorez.io/api/mcp
 | **ChatGPT** | Plugins, then the plus button, Add custom MCP server. Paste the address and choose OAuth. In a new chat, type `@` and pick Bookstorez. |
 | **Gemini** (web, then phone) | On a computer, open gemini.google.com, then Settings, Connected Apps, Add a custom app. Paste the address and press Next. In a chat, type `@` and pick Bookstorez. For now, Google offers this to adults in the US, in English. |
 | **Grok** | Open grok.com/connectors, scroll to the bottom and press Add a custom connector. Name it bookstorez, paste the address, press Add MCP and sign in. |
+| **Perplexity** | Plugins, then Add custom, Add MCP connector, Remote. Name it Bookstorez and paste the address. Under Advanced, choose OAuth and Streamable HTTP. Press Add as plugin, then Connect. |
+| **Mistral** | Connectors, then Add Connector, Custom MCP Connector. Name it bookstorez, paste the address and press Connect. |
 | **Claude Code** | `claude mcp add --transport http bookstorez https://bookstorez.io/api/mcp`, then type `/mcp` and sign in. |
 | **Codex** | `codex mcp add bookstorez --url https://bookstorez.io/api/mcp` |
 | **Cursor** | Add `{"mcpServers": {"bookstorez": {"url": "https://bookstorez.io/api/mcp"}}}` to `.cursor/mcp.json`. |
+| **VS Code** | Run **MCP: Add Server** from the Command Palette, choose HTTP and paste the address. Sign in when it asks. |
 | **Gemini CLI** | `gemini extensions install https://github.com/Harber-Glaves/bookstorez`, then type `/mcp auth bookstorez`. |
 
 Some apps only let you add your own connections on certain plans or in certain countries. Step-by-step instructions for each app are at [bookstorez.io/connect-ai](https://bookstorez.io/connect-ai).
