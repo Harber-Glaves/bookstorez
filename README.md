@@ -1,5 +1,7 @@
 # Bookstorez MCP server: make and sell ebooks with Claude, ChatGPT, Gemini, Grok or Perplexity
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-harber-glaves-bookstorez-e5409f85/badge.svg)](https://www.tensorblock.co/mcp/servers/github-harber-glaves-bookstorez-e5409f85)
+
 ![Three pages of a puppy workbook made with the Bookstorez MCP server](assets/social.png)
 
 Write a book with your AI. Get it back as a designed PDF with a cover, waiting in your own shop.
